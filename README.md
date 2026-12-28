@@ -6,7 +6,7 @@ I'm a Software Developer with 4–5 years of experience building and maintaining
 
 I have experience working on ERP, accounting, e-commerce, and order-management systems, developing backend features, handling complex business logic, optimizing databases, and improving application performance.
 
-### 🛠️ Tech Stack**ثالثًا: شكل الـ Profile README المقترح**
+### 🛠️ Tech Stack
 
 - **Backend:** PHP, Laravel, Symfony, Yii2
 - **Frontend:** JavaScript, TypeScript, React, Vue.js, HTML, CSS
